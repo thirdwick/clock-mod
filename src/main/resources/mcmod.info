@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "clockbytarot",
+    "name": "Clock",
+    "description": "Configurable clocks, timers, playtime tracking, and reminders for Minecraft 1.8.9.",
+    "version": "1.0.0",
+    "mcversion": "1.8.9",
+    "authorList": [
+      "Tarot"
+    ],
+    "dependencies": []
+  }
+]
